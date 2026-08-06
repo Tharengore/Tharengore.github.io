@@ -5,18 +5,12 @@ const navigationLinks = document.querySelector(".nav-links");
 const navigationItems = document.querySelectorAll(".nav-links a");
 const currentYear = document.querySelector("#current-year");
 
-if (currentYear) {
-    currentYear.textContent = new Date().getFullYear();
-}
+if (currentYear) currentYear.textContent = new Date().getFullYear();
 
 if (menuButton && navigationLinks) {
     menuButton.addEventListener("click", () => {
         const menuIsOpen = navigationLinks.classList.toggle("open");
-
-        menuButton.setAttribute(
-            "aria-expanded",
-            menuIsOpen.toString()
-        );
+        menuButton.setAttribute("aria-expanded", menuIsOpen.toString());
     });
 }
 

@@ -2,37 +2,16 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <meta
-        name="description"
-        content="The professional portfolio of Jason Hayward, a game developer specializing in Unreal Engine, C++, and Blueprint development."
-    >
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The professional portfolio of Jason Hayward, a game developer specializing in Unreal Engine, C++, and Blueprint development.">
     <title>Jason Hayward | Game Developer</title>
-
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
     <header class="site-header">
         <nav class="navbar">
             <a class="logo" href="#home">JH</a>
-
-            <button
-                class="menu-button"
-                type="button"
-                aria-label="Open navigation menu"
-                aria-expanded="false"
-            >
-                ☰
-            </button>
-
+            <button class="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
@@ -44,28 +23,15 @@
     </header>
 
     <main>
-
         <section id="home" class="hero">
             <div class="hero-content">
                 <p class="intro-text">Hello, my name is</p>
-
                 <h1>Jason Hayward</h1>
-
                 <h2>Game Developer</h2>
-
-                <p class="hero-description">
-                    I develop interactive gameplay systems using Unreal Engine,
-                    C++, and Blueprint visual scripting.
-                </p>
-
+                <p class="hero-description">I develop interactive gameplay systems using Unreal Engine, C++, and Blueprint visual scripting.</p>
                 <div class="hero-buttons">
-                    <a class="button primary-button" href="#projects">
-                        View My Projects
-                    </a>
-
-                    <a class="button secondary-button" href="resume.html">
-                        View Resume
-                    </a>
+                    <a class="button primary-button" href="#projects">View My Projects</a>
+                    <a class="button secondary-button" href="resume.html">View Resume</a>
                 </div>
             </div>
         </section>
@@ -73,128 +39,90 @@
         <section id="about" class="content-section">
             <div class="section-container">
                 <p class="section-label">About Me</p>
-
                 <h2>Building games and solving technical problems</h2>
-
-                <p>
-                    I am completing a Bachelor of Science in Game Development at
-                    Full Sail University with experience developing gameplay systems,
-                    artificial intelligence, networking applications, graphics
-                    projects, and database systems.
-                </p>
-
-                <p>
-                    My primary interests include Unreal Engine development,
-                    gameplay programming, C++, Blueprint scripting, character
-                    systems, and collaborative game development.
-                </p>
-
-                <p>
-                    Alongside my technical education, I bring more than ten years
-                    of professional experience as a Senior Security Officer.
-                    That career has strengthened my leadership, communication,
-                    conflict-resolution, and decision-making skills.
-                </p>
+                <p>I am completing a Bachelor of Science in Game Development at Full Sail University with experience developing gameplay systems, artificial intelligence, networking applications, graphics projects, and database systems.</p>
+                <p>My primary interests include Unreal Engine development, gameplay programming, C++, Blueprint scripting, character systems, and collaborative game development.</p>
+                <p>Alongside my technical education, I bring more than ten years of professional experience as a Senior Security Officer. That career has strengthened my leadership, communication, conflict-resolution, and decision-making skills.</p>
             </div>
         </section>
 
         <section id="projects" class="content-section alternate-section">
             <div class="section-container">
                 <p class="section-label">Featured Work</p>
-
                 <h2>Projects</h2>
 
-                <div class="project-grid">
+                <article class="featured-project">
+                    <div class="project-video-wrap">
+                        <video class="project-video" controls muted loop playsinline preload="metadata" poster="assets/images/monstrous-rumble-poster.jpg">
+                            <source src="assets/videos/monstrous-rumble-gameplay.mp4" type="video/mp4">
+                            Your browser does not support HTML video.
+                        </video>
+                        <span class="development-badge"><span aria-hidden="true">●</span> Active Development</span>
+                    </div>
 
+                    <div class="featured-project-content">
+                        <p class="project-type">Unreal Engine 5 Team Project</p>
+                        <h3>Monstrous Rumble</h3>
+                        <p class="project-summary">A multiplayer arcade basketball game where monster characters compete through responsive sports mechanics, custom character assets, and context-sensitive animation systems. The project is actively being expanded with new gameplay features, polish, and technical refinement.</p>
+
+                        <div class="contribution-grid">
+                            <section class="contribution-card">
+                                <h4>Gameplay Systems</h4>
+                                <p>Developed core gameplay mechanics, player statistics, basketball interactions, shot execution, and scoring logic.</p>
+                            </section>
+                            <section class="contribution-card">
+                                <h4>Context-Sensitive Animation</h4>
+                                <p>Implemented gameplay logic that selects different animations for three-point shots, inside shots, layups, and dunks.</p>
+                            </section>
+                            <section class="contribution-card">
+                                <h4>Character & Asset Creation</h4>
+                                <p>Created and integrated player character assets, configured models for Unreal Engine, and connected them to gameplay and animation systems.</p>
+                            </section>
+                            <section class="contribution-card">
+                                <h4>Scoring Mechanics</h4>
+                                <p>Built and refined scoring systems so basket values and gameplay feedback respond correctly to shot type and court position.</p>
+                            </section>
+                        </div>
+
+                        <div class="developer-note">
+                            <p class="developer-note-label">Development Challenge</p>
+                            <h4>Dynamic Shot Animation System</h4>
+                            <p>Rather than relying on one generic shooting animation, the system evaluates the player's position and shot context to determine whether the action should use a three-point, inside-shot, layup, or dunk animation while keeping gameplay responsive.</p>
+                        </div>
+
+                        <ul class="technology-list" aria-label="Technologies used">
+                            <li>Unreal Engine 5</li>
+                            <li>C++</li>
+                            <li>Blueprints</li>
+                            <li>Animation Integration</li>
+                            <li>Perforce</li>
+                            <li>Blender</li>
+                            <li>GitHub</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <div class="project-grid secondary-projects">
                     <article class="project-card">
-                        <div class="project-image placeholder-image">
-                            Project Image
-                        </div>
-
-                        <div class="project-content">
-                            <p class="project-type">Unreal Engine Team Project</p>
-
-                            <h3>Monstrous Rumble</h3>
-
-                            <p>
-                                A monster-themed basketball game featuring
-                                custom characters, animation retargeting,
-                                gameplay systems, and team-based development.
-                            </p>
-
-                            <ul class="technology-list">
-                                <li>Unreal Engine</li>
-                                <li>C++</li>
-                                <li>Blueprints</li>
-                                <li>Perforce</li>
-                                <li>Blender</li>
-                                <li>Github</li>
-                            </ul>
-
-                            <a class="project-link" href="#">
-                                Project page coming soon
-                            </a>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-image placeholder-image">
-                            Project Image
-                        </div>
-
+                        <div class="project-image placeholder-image">Project Image</div>
                         <div class="project-content">
                             <p class="project-type">Graphics Programming</p>
-
                             <h3>Vulkan Renderer</h3>
-
-                            <p>
-                                A graphics programming project featuring Vulkan,
-                                HLSL shaders, model loading, camera controls,
-                                lighting, and GPU resource management.
-                            </p>
-
-                            <ul class="technology-list">
-                                <li>C++</li>
-                                <li>Vulkan</li>
-                                <li>HLSL</li>
-                                <li>Visual Studio</li>
-                            </ul>
-
-                            <a class="project-link" href="#">
-                                Project page coming soon
-                            </a>
+                            <p>A graphics programming project featuring Vulkan, HLSL shaders, model loading, camera controls, lighting, and GPU resource management.</p>
+                            <ul class="technology-list"><li>C++</li><li>Vulkan</li><li>HLSL</li><li>Visual Studio</li></ul>
+                            <a class="project-link" href="#">Project page coming soon</a>
                         </div>
                     </article>
-
                     <article class="project-card">
-                        <div class="project-image placeholder-image">
-                            Project Image
-                        </div>
-
+                        <div class="project-image placeholder-image">Project Image</div>
                         <div class="project-content">
                             <p class="project-type">Network Programming</p>
-
                             <h3>TCP Client and Server</h3>
-
-                            <p>
-                                A Windows networking application that establishes
-                                TCP connections and sends messages between a
-                                client and server using Winsock.
-                            </p>
-
-                            <ul class="technology-list">
-                                <li>C++</li>
-                                <li>Winsock</li>
-                                <li>TCP/IP</li>
-                                <li>Visual Studio</li>
-                            </ul>
-
-                            <a class="project-link" href="#">
-                                Project page coming soon
-                            </a>
+                            <p>A Windows networking application that establishes TCP connections and sends messages between a client and server using Winsock.</p>
+                            <ul class="technology-list"><li>C++</li><li>Winsock</li><li>TCP/IP</li><li>Visual Studio</li></ul>
+                            <a class="project-link" href="#">Project page coming soon</a>
                         </div>
                     </article>
-
                 </div>
             </div>
         </section>
@@ -202,30 +130,11 @@
         <section id="skills" class="content-section">
             <div class="section-container">
                 <p class="section-label">Technical Experience</p>
-
                 <h2>Skills and Tools</h2>
-
                 <div class="skills-grid">
-                    <div class="skill-group">
-                        <h3>Programming</h3>
-                        <p>C++, SQL, Python, MATLAB, HTML, CSS, JavaScript</p>
-                    </div>
-
-                    <div class="skill-group">
-                        <h3>Game Development</h3>
-                        <p>
-                            Unreal Engine, Blueprints, gameplay systems,
-                            artificial intelligence, animation retargeting
-                        </p>
-                    </div>
-
-                    <div class="skill-group">
-                        <h3>Development Tools</h3>
-                        <p>
-                            Visual Studio, GitHub, GitHub Desktop, Perforce,
-                            Blender, MySQL Workbench
-                        </p>
-                    </div>
+                    <div class="skill-group"><h3>Programming</h3><p>C++, SQL, Python, MATLAB, HTML, CSS, JavaScript</p></div>
+                    <div class="skill-group"><h3>Game Development</h3><p>Unreal Engine, Blueprints, gameplay systems, artificial intelligence, animation retargeting</p></div>
+                    <div class="skill-group"><h3>Development Tools</h3><p>Visual Studio, GitHub, GitHub Desktop, Perforce, Blender, MySQL Workbench</p></div>
                 </div>
             </div>
         </section>
@@ -233,60 +142,19 @@
         <section id="contact" class="content-section alternate-section">
             <div class="section-container contact-container">
                 <p class="section-label">Get in Touch</p>
-
                 <h2>Contact Me</h2>
-
-                <p>
-                    I am interested in opportunities involving game
-                    development, Unreal Engine development, and software
-                    engineering.
-                </p>
-
+                <p>I am interested in opportunities involving game development, Unreal Engine development, and software engineering.</p>
                 <div class="contact-links">
-                    <a
-                        class="button primary-button"
-                        href="mailto:JasonHayward.dev@gmail.com"
-                    >
-                        Email
-                    </a>
-
-                    <a
-                        class="button secondary-button"
-                        href="https://github.com/Tharengore"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        GitHub
-                    </a>
-
-                    <a
-                        class="button secondary-button"
-                        href="https://www.linkedin.com/in/jason-hayward-949a21314/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        LinkedIn
-                    </a>
-
-                    <a
-                        class="button secondary-button"
-                        href="resume.html"
-                    >
-                        Resume
-                    </a>
+                    <a class="button primary-button" href="mailto:JasonHayward.dev@gmail.com">Email</a>
+                    <a class="button secondary-button" href="https://github.com/Tharengore" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a class="button secondary-button" href="https://www.linkedin.com/in/jason-hayward-949a21314/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a class="button secondary-button" href="resume.html">Resume</a>
                 </div>
             </div>
         </section>
-
     </main>
 
-    <footer class="site-footer">
-        <p>
-            &copy; <span id="current-year"></span> Jason Hayward.
-            Built with HTML, CSS, and JavaScript.
-        </p>
-    </footer>
-
+    <footer class="site-footer"><p>&copy; <span id="current-year"></span> Jason Hayward. Built with HTML, CSS, and JavaScript.</p></footer>
     <script src="js/script.js"></script>
 </body>
 </html>
