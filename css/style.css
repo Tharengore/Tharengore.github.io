@@ -47,7 +47,7 @@ ul { list-style: none; }
 
 .featured-project { overflow: hidden; border: 1px solid var(--border); border-radius: 18px; background: linear-gradient(145deg, rgba(26,35,50,.98), rgba(13,21,34,.98)); box-shadow: 0 24px 70px rgba(0,0,0,.28); }
 .project-video-wrap { position: relative; overflow: hidden; background: #03070d; }
-.project-video { display: block; width: 70%; aspect-ratio: 16/9; object-fit: cover; background: #03070d; }
+.project-video { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; background: #03070d; }
 .development-badge { position: absolute; top: 1rem; left: 1rem; display: inline-flex; align-items: center; gap: .5rem; padding: .52rem .8rem; border: 1px solid rgba(74,222,128,.45); border-radius: 999px; background: rgba(6,20,13,.86); color: #bbf7d0; font-size: .78rem; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; backdrop-filter: blur(10px); }
 .development-badge span { color: var(--success); font-size: .7rem; text-shadow: 0 0 14px rgba(74,222,128,.9); }
 .featured-project-content { padding: clamp(1.5rem, 4vw, 3rem); }
@@ -76,6 +76,13 @@ ul { list-style: none; }
 .technology-list li { padding: .3rem .65rem; border: 1px solid var(--border); border-radius: 999px; color: var(--text-secondary); font-size: .78rem; }
 .featured-project .technology-list { margin-bottom: 0; }
 .project-link { color: var(--accent); font-weight: 800; }
+
+/* Pongman showcase — intentionally constrained so the portrait-ish capture does not dominate the page. */
+.pongman-card { grid-column: span 1; }
+.pongman-video-shell { display: flex; justify-content: center; padding: 1.25rem 1.25rem 0; background: #03070d; }
+.pongman-video { display: block; width: min(100%, 680px); max-height: 430px; object-fit: contain; border-radius: 10px; background: #03070d; }
+.project-detail { margin-top: 1rem; font-size: .92rem; line-height: 1.65; }
+.project-detail strong { color: var(--text-primary); }
 
 .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
 .skill-group { padding: 1.6rem; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
@@ -110,7 +117,7 @@ ul { list-style: none; }
 .resume-skill-list { color: var(--text-secondary); }
 .resume-skill-list li + li { margin-top: .45rem; }
 
-@media (max-width: 800px) {
+@media (max-width: 850px) {
     .project-grid, .secondary-projects, .skills-grid, .contribution-grid, .resume-layout { grid-template-columns: 1fr; }
     .menu-button { display: block; }
     .nav-links { position: absolute; top: 72px; right: 5%; display: none; width: min(300px,90%); padding: 1.5rem; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); flex-direction: column; align-items: flex-start; }

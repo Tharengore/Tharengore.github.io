@@ -103,14 +103,19 @@
                 </article>
 
                 <div class="project-grid secondary-projects">
-                    <article class="project-card">
-                        <div class="project-image placeholder-image">Project Image</div>
+                    <article class="project-card pongman-card">
+                        <div class="pongman-video-shell">
+                            <video class="pongman-video" controls muted loop playsinline preload="metadata" poster="assets/images/pongman-poster.jpg">
+                                <source src="assets/videos/pongman-gameplay.mp4" type="video/mp4">
+                                Your browser does not support HTML video.
+                            </video>
+                        </div>
                         <div class="project-content">
-                            <p class="project-type">Graphics Programming</p>
-                            <h3>Vulkan Renderer</h3>
-                            <p>A graphics programming project featuring Vulkan, HLSL shaders, model loading, camera controls, lighting, and GPU resource management.</p>
-                            <ul class="technology-list"><li>C++</li><li>Vulkan</li><li>HLSL</li><li>Visual Studio</li></ul>
-                            <a class="project-link" href="#">Project page coming soon</a>
+                            <p class="project-type">Vulkan / Custom Engine Development</p>
+                            <h3>Pongman</h3>
+                            <p>A Pac-Man-inspired game built in C++ on top of a custom Vulkan rendering framework. Pongman demonstrates gameplay programming alongside lower-level graphics, engine, input, audio, collision, and entity-system development.</p>
+                            <ul class="technology-list"><li>C++</li><li>Vulkan</li><li>HLSL</li><li>Gateware</li><li>EnTT ECS</li><li>Visual Studio</li></ul>
+                            <p class="project-detail"><strong>Technical highlights:</strong> custom Vulkan rendering, GPU buffers and shaders, ECS-driven gameplay, player and enemy systems, collision handling, audio integration, input handling, and level loading.</p>
                         </div>
                     </article>
                     <article class="project-card">
