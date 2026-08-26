@@ -40,8 +40,8 @@
             <div class="section-container">
                 <p class="section-label">About Me</p>
                 <h2>Building games and solving technical problems</h2>
-                <p>I am completing a Bachelor of Science in Game Development at Full Sail University with experience developing gameplay systems, artificial intelligence, networking applications, graphics projects, and database systems.</p>
-                <p>My primary interests include Unreal Engine development, gameplay programming, C++, Blueprint scripting, character systems, and collaborative game development.</p>
+                <p>I earned a Bachelor of Science in Game Development from Full Sail University with experience developing gameplay systems, artificial intelligence, networking applications, graphics projects, and database systems.</p>
+                <p>My primary interests include Unreal Engine development, gameplay programming, C++, Blueprint scripting, character systems, local AI experimentation, and collaborative game development.</p>
                 <p>Alongside my technical education, I bring more than ten years of professional experience as a Senior Security Officer. That career has strengthened my leadership, communication, conflict-resolution, and decision-making skills.</p>
             </div>
         </section>
@@ -118,6 +118,20 @@
                             <p class="project-detail"><strong>Technical highlights:</strong> custom Vulkan rendering, GPU buffers and shaders, ECS-driven gameplay, player and enemy systems, collision handling, audio integration, input handling, and level loading.</p>
                         </div>
                     </article>
+
+                    <article class="project-card">
+                        <div class="project-image placeholder-image">Demo Video Coming Soon</div>
+                        <div class="project-content">
+                            <p class="project-type">AI / Unreal Engine R&amp;D</p>
+                            <h3>Local AI NPC System</h3>
+                            <p>An in-development Unreal Engine 5 prototype that connects NPC interactions to a locally hosted Qwen3-0.6B language model through llama.cpp, enabling contextual in-game dialogue without requiring cloud inference.</p>
+                            <ul class="technology-list"><li>Unreal Engine 5</li><li>C++</li><li>Qwen3-0.6B</li><li>llama.cpp</li><li>HTTP/JSON</li><li>Local LLM</li></ul>
+                            <p class="project-detail"><strong>Current prototype:</strong> asynchronous inference, structured JSON responses, validation, timeout handling, authored-dialogue fallback, and NPC context including role, personality, mood, and interaction state.</p>
+                            <p class="project-detail"><strong>Optimization:</strong> profiled Unreal runtime memory pressure and recovered roughly 600 MB of GPU headroom by removing duplicate preview rendering, limiting oversized textures, and tuning virtual-shadow memory usage.</p>
+                            <p class="project-detail"><strong>In development:</strong> persistent memory, world-state awareness, goal formation, NPC-to-NPC interaction, and bounded autonomous behavior while targeting a lightweight local memory footprint.</p>
+                        </div>
+                    </article>
+
                     <article class="project-card">
                         <div class="project-image placeholder-image">Project Image</div>
                         <div class="project-content">
@@ -138,8 +152,8 @@
                 <h2>Skills and Tools</h2>
                 <div class="skills-grid">
                     <div class="skill-group"><h3>Programming</h3><p>C++, SQL, Python, MATLAB, HTML, CSS, JavaScript</p></div>
-                    <div class="skill-group"><h3>Game Development</h3><p>Unreal Engine, Blueprints, gameplay systems, artificial intelligence, animation retargeting</p></div>
-                    <div class="skill-group"><h3>Development Tools</h3><p>Visual Studio, GitHub, GitHub Desktop, Perforce, Blender, MySQL Workbench</p></div>
+                    <div class="skill-group"><h3>Game Development</h3><p>Unreal Engine, Blueprints, gameplay systems, artificial intelligence, animation retargeting, local LLM integration</p></div>
+                    <div class="skill-group"><h3>Development Tools</h3><p>Visual Studio, GitHub, GitHub Desktop, Perforce, Blender, MySQL Workbench, llama.cpp</p></div>
                 </div>
             </div>
         </section>
