@@ -120,15 +120,22 @@
                     </article>
 
                     <article class="project-card">
-                        <div class="project-image placeholder-image">Demo Video Coming Soon</div>
+                        <div class="pongman-video-shell">
+                            <video class="pongman-video" controls playsinline preload="metadata" aria-label="AI NPC Framework development showcase">
+                                <source src="assets/videos/ai-npc-framework-demo.mp4" type="video/mp4">
+                                Your browser does not support HTML video.
+                            </video>
+                        </div>
                         <div class="project-content">
                             <p class="project-type">AI / Unreal Engine R&amp;D</p>
-                            <h3>Local AI NPC System</h3>
-                            <p>An in-development Unreal Engine 5 prototype that connects NPC interactions to a locally hosted Qwen3-0.6B language model through llama.cpp, enabling contextual in-game dialogue without requiring cloud inference.</p>
+                            <h3>Local AI NPC Framework</h3>
+                            <p class="project-detail"><strong>Active Development | Development Showcase #1</strong> — narrated demonstration.</p>
+                            <p>An in-development Unreal Engine 5 prototype that connects NPC interactions to a locally hosted Qwen3-0.6B language model through llama.cpp, enabling contextual player-to-NPC dialogue and NPC-to-NPC interactions without requiring cloud inference.</p>
                             <ul class="technology-list"><li>Unreal Engine 5</li><li>C++</li><li>Qwen3-0.6B</li><li>llama.cpp</li><li>HTTP/JSON</li><li>Local LLM</li></ul>
                             <p class="project-detail"><strong>Current prototype:</strong> asynchronous inference, structured JSON responses, validation, timeout handling, authored-dialogue fallback, and NPC context including role, personality, mood, and interaction state.</p>
                             <p class="project-detail"><strong>Optimization:</strong> profiled Unreal runtime memory pressure and recovered roughly 600 MB of GPU headroom by removing duplicate preview rendering, limiting oversized textures, and tuning virtual-shadow memory usage.</p>
-                            <p class="project-detail"><strong>In development:</strong> persistent memory, world-state awareness, goal formation, NPC-to-NPC interaction, and bounded autonomous behavior while targeting a lightweight local memory footprint.</p>
+                            <p class="project-detail"><strong>Engineering targets:</strong> no more than 1 GB of additional system RAM and 1 GB of additional VRAM for the AI subsystem, while minimizing inference latency and maintaining responsive gameplay. These are design targets, not verified benchmarks.</p>
+                            <p class="project-detail"><strong>In development:</strong> persistent memory, world-state awareness, goal formation, and bounded autonomous behavior, building on functional NPC-to-NPC interactions.</p>
                         </div>
                     </article>
 
